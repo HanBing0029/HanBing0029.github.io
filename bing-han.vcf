@@ -1,8 +1,9 @@
 BEGIN:VCARD
 VERSION:3.0
 N:Han;Bing;;;
-FN:Han Bing
-ORG:Tsinghua University
+FN:Bing Han
+ORG:Tsinghua University;School of Vehicle and Mobility
 TITLE:Ph.D. Student
 EMAIL;TYPE=INTERNET,WORK:hanb21@mails.tsinghua.edu.cn
+URL:https://hanbing0029.github.io/
 END:VCARD

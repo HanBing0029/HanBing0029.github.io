@@ -7,12 +7,12 @@
 
   var META = {
     en: {
-      title: 'Han Bing (韩冰) · Ph.D. Student at Tsinghua University',
-      description: 'Academic homepage of Han Bing (韩冰), a Ph.D. student at Tsinghua University. Email: hanb21@mails.tsinghua.edu.cn.'
+      title: 'Bing Han (韩冰) · Ph.D. Student at Tsinghua University',
+      description: 'Academic homepage of Bing Han (韩冰), a Ph.D. student at the School of Vehicle and Mobility, Tsinghua University. Research interests: autonomous driving VLA, world models, large-model inference optimization, and vehicle–road cooperative VLA.'
     },
     zh: {
-      title: '韩冰 · 清华大学博士研究生',
-      description: '韩冰，清华大学博士研究生。个人学术主页与联系方式：hanb21@mails.tsinghua.edu.cn。'
+      title: '韩冰（Bing Han）· 清华大学车辆与运载学院博士研究生',
+      description: '韩冰（Bing Han），清华大学车辆与运载学院博士研究生（2025–2030），研究方向包括自动驾驶 VLA、世界模型、大模型推理优化与车路协同 VLA。'
     }
   };
 
